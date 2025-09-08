@@ -1,2 +1,2 @@
 # sonne-pommes-techno
-discover of Watrix Bros and the gang
+discover of the Watrix Bros and the gang
